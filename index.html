@@ -423,6 +423,7 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
 .rehearse{position:fixed;left:50%;transform:translateX(-50%);top:12px;z-index:20;display:none;align-items:center;gap:14px;padding:9px 16px;border-radius:30px;
   background:rgba(12,19,36,.92);font:500 14px Geist,sans-serif;color:#8E99B0;font-variant-numeric:tabular-nums}
 .rehearse.show{display:flex}
+.rehearse b,.rehearse span{white-space:nowrap}
 .rehearse b{color:#F2F5FA;font-weight:600}
 .rehearse .clk{font-size:16px;color:#F2F5FA;font-weight:650}
 .rehearse .late{color:#FF5A4E}.rehearse .ok{color:#5CB0FF}
@@ -772,7 +773,7 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
   <h4>Atajos</h4>
   <b>→ · Espacio</b> avanzar<br><b>←</b> volver<br><b>F</b> pantalla completa<br>
   <b>T</b> iniciar o pausar el cronómetro<br><b>R</b> reiniciarlo<br>
-  <b>P</b> mostrar bloque, tiempo y plan del guion<br><b>?</b> esta ayuda
+  <b>P</b> mostrar quién habla, tiempo y plan del guion<br><b>?</b> esta ayuda
 </div></div>
 
 <script>
@@ -921,16 +922,16 @@ function go(i){
 }
 /* ENSAYO — cronómetro contra el plan del guion (segundos por slide) */
 const PLAN=[15,30,25,30,40,30,65,35,40,50,35,35,35,30,40,30,5];
-const BLOCKS=[['A','La empresa',0,5],['B','El caso',6,8],['C','Solución y evaluación',9,11],['D','Evaluación y cierre',12,16]];
+const BLOCKS=[['Pedro Piccolo','La empresa',0,3],['Pedro Bulgach','Empresa y acusación',4,6],['Marc Dumanjo','El caso y la solución',7,9],['Ignacio Bernad','Evaluación y propuesta',10,14],['Pedro Piccolo','Cierre',15,16]];
 const reh=document.getElementById('reh'),help=document.getElementById('help');
 let t0=null,acc=0,showReh=false;
 const mmss=s=>{s=Math.round(Math.abs(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const elapsed=()=>(acc+(t0?performance.now()-t0:0))/1000;
 function drawReh(){
   reh.classList.toggle('show',showReh||t0!==null||acc>0);
-  const i=Math.min(cur,PLAN.length-1),b=BLOCKS.find(b=>i>=b[2]&&i<=b[3])||BLOCKS[3];
+  const i=Math.min(cur,PLAN.length-1),b=BLOCKS.find(b=>i>=b[2]&&i<=b[3])||BLOCKS[4];
   const plan=PLAN.slice(0,i+1).reduce((a,x)=>a+x,0),el=elapsed(),d=el-plan;
-  reh.innerHTML=`<b>Bloque ${b[0]}</b><span>${b[1]}</span><span>slide ${cur+1}</span>`+
+  reh.innerHTML=`<b>${b[0]}</b><span>${b[1]}</span><span>slide ${cur+1}</span>`+
     `<span class="clk">${mmss(el)}</span><span>plan ${mmss(plan)}</span>`+
     `<span class="${d>15?'late':'ok'}">${d>=0?'+':'−'}${mmss(d)}</span>${t0?'':'<span>(pausa · T)</span>'}`;
 }
