@@ -111,7 +111,14 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
 .slide.active .s3n1{stroke-dashoffset:0;transition-delay:.6s}
 .slide.active .s3n2{stroke-dashoffset:0;transition-delay:.8s}
 .slide.active .s3n3{stroke-dashoffset:0;transition-delay:1.15s}
+.s3 .eq{top:290px}
 .s3 .goods{position:absolute;left:120px;right:120px;top:720px;display:grid;grid-template-columns:1fr 1fr;gap:120px}
+.s3 .goods > div{border-top:3px solid var(--blue-lt);padding-top:26px}
+.s3 .goods > div.ext{border-color:var(--red)}
+.s3 .goods .k{display:block;font-size:24px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-lt);margin-bottom:10px}
+.s3 .goods .ext .k{color:var(--red)}
+.s3 .goods p{font-size:36px;line-height:1.25;letter-spacing:-.015em;color:var(--soft)}
+.s3 .goods p b{color:var(--ink);font-weight:600}
 .s3 .foot{position:absolute;left:120px;bottom:110px}
 
 /* ---------- 4 · Triángulo ---------- */
@@ -476,14 +483,18 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
 </section>
 
 <!-- 3 · MISIÓN -->
-<section class="slide s3" data-ch="1" data-k="Misión y visión">
+<section class="slide s3" data-ch="1" data-k="Misión · Bien interno y bien externo (Cortina)">
   <p class="st mis r">La misión de Meta: <b>“construir el futuro de la conexión humana”</b></p>
   <p class="st vis r">La visión: <b>superinteligencia personal para todos</b></p>
   <div class="eq">
     <p class="w r">Promete <span class="c1">conexión.</span></p>
     <p class="w w2 r">Vive de la <span class="c2">atención.</span></p>
   </div>
-  <p class="src">Fuentes: Meta, Form 10-K 2025 · Cortina, bien interno y bien externo</p>
+  <div class="goods">
+    <div class="r"><span class="k">Bien interno</span><p>Lo que busca la actividad: <b>conectar personas</b>.</p></div>
+    <div class="r ext"><span class="k">Bien externo</span><p>Lo que genera el ingreso: <b>la atención que se vende a los anunciantes</b>.</p></div>
+  </div>
+  <p class="src">Fuentes: Meta, Form 10-K 2025 · Adela Cortina, bienes internos y externos de una actividad</p>
 </section>
 
 <!-- 4 · LA PERSONA EN JUEGO -->
@@ -909,7 +920,7 @@ function go(i){
   history.replaceState(null,'','#'+(cur+1));
 }
 /* ENSAYO — cronómetro contra el plan del guion (segundos por slide) */
-const PLAN=[15,30,20,30,40,30,65,35,40,50,35,35,35,30,40,30,5];
+const PLAN=[15,30,25,30,40,30,65,35,40,50,35,35,35,30,40,30,5];
 const BLOCKS=[['A','La empresa',0,5],['B','El caso',6,8],['C','Solución y evaluación',9,11],['D','Evaluación y cierre',12,16]];
 const reh=document.getElementById('reh'),help=document.getElementById('help');
 let t0=null,acc=0,showReh=false;
