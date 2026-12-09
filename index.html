@@ -404,7 +404,7 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
 .s13 .tally{margin-top:18px;font-size:28px;color:var(--soft)}
 .s13 .tally b{color:var(--ink);font-weight:600}.s13 .tally .rd{color:var(--red)}
 .s13 .fail{position:absolute;left:120px;right:120px;top:420px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.s13 .half{position:absolute;left:120px;right:120px;top:730px;display:flex;flex-wrap:wrap;gap:14px 16px;align-items:center}
+.s13 .half{position:absolute;left:120px;right:120px;top:780px;display:flex;flex-wrap:wrap;gap:14px 16px;align-items:center}
 .s13 .half .hl0{font-size:22px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-right:8px}
 .s13 .pill{display:flex;align-items:center;gap:12px;background:var(--field);border-radius:40px;padding:12px 24px 12px 14px;font-size:24px;color:var(--soft)}
 .s13 .pill b{color:var(--ink);font-weight:600}
@@ -699,7 +699,7 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
   <div class="fail">
     <div class="cell r hl"><div class="vm x pop"><svg viewBox="0 0 56 56"><path d="M16 16 L40 40 M40 16 L16 40"/></svg></div><span class="nm">No elegir dañar</span><p class="d">El negocio no justifica exponer a menores</p></div>
     <div class="cell r"><div class="vm x pop"><svg viewBox="0 0 56 56"><path d="M16 16 L40 40 M40 16 L16 40"/></svg></div><span class="nm">Efectos colaterales</span><p class="d">Había alternativa: el acuerdo lo probó</p></div>
-    <div class="cell r"><div class="vm x pop"><svg viewBox="0 0 56 56"><path d="M16 16 L40 40 M40 16 L16 40"/></svg></div><span class="nm">Equidad</span><p class="d">Un tercero imparcial no lo aprobaría</p></div>
+    <div class="cell r"><div class="vm x pop"><svg viewBox="0 0 56 56"><path d="M16 16 L40 40 M40 16 L16 40"/></svg></div><span class="nm">Equidad</span><p class="d">Un tercero imparcial no aprobaría un diseño que puede generar uso compulsivo en menores</p></div>
   </div>
   <div class="half r">
     <span class="hl0">A medias</span>
@@ -709,8 +709,7 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
     <span class="pill"><span class="vm h"><svg viewBox="0 0 56 56"><path d="M14 28 L42 28"/></svg></span><b>Confidencialidad</b> edad sin exponer datos</span>
     <span class="pill"><span class="vm h"><svg viewBox="0 0 56 56"><path d="M14 28 L42 28"/></svg></span><b>Eficiencia</b> falta medir resultados</span>
   </div>
-  <p class="st claim r">Primero, no dañar: <b>se podía proteger antes, y no se hizo</b>.</p>
-  <p class="src">Principios de eticidad de J. M. Elegido · ética digital: primum non nocere</p>
+  <p class="src">Principios de eticidad de J. M. Elegido</p>
 </div></section>
 
 <!-- 14 · PROPUESTA -->
@@ -937,7 +936,7 @@ function go(i){
   history.replaceState(null,'','#'+(cur+1));
 }
 /* ENSAYO — cronómetro contra el plan del guion (segundos por slide) */
-const PLAN=[15,30,25,30,40,30,65,35,40,50,35,35,35,30,40,30,5];
+const PLAN=[15,30,25,30,40,30,65,35,40,50,35,40,35,40,40,30,5];
 const BLOCKS=[['Pedro Piccolo','La empresa',0,3],['Pedro Bulgach','Empresa y acusación',4,6],['Marc Dumanjo','El caso y la solución',7,9],['Ignacio Bernad','Evaluación y propuesta',10,14],['Pedro Piccolo','Cierre',15,16]];
 const reh=document.getElementById('reh'),help=document.getElementById('help');
 let t0=null,acc=0,showReh=false;
