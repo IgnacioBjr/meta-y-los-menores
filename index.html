@@ -257,7 +257,8 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
 .money .cap{margin-top:12px;font-size:20px;color:var(--faint)}
 
 /* ---------- 10 · Triple E ---------- */
-.s10 .cols{display:grid;grid-template-columns:440px 1fr 440px;gap:90px;margin-top:100px}
+.s10 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:80px;margin-top:100px}
+.s10 .cols .d{min-height:2.6em}
 .verdict{width:110px;height:110px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;margin-bottom:36px}
 .verdict svg{width:56px;height:56px}
 .verdict.half{background:conic-gradient(var(--blue) 0 50%,var(--dim) 50% 100%)}
@@ -271,6 +272,8 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
 .cmp .bx{height:44px;border-radius:8px;transform-origin:left;transform:scaleX(0);transition:transform 1.5s var(--ease-io) .8s}
 .cmp .b1{width:4.9%;background:var(--blue);min-width:28px}
 .cmp .b2{width:100%;background:var(--dim)}
+.cmp .full{width:100%;background:var(--blue)}
+.cmp .unk{width:100%;background:none;border:2px dashed #46557a}
 .slide.active .cmp .bx{transform:none}
 
 /* ---------- 11 · Posturas ---------- */
@@ -635,15 +638,23 @@ h2{font-size:88px;font-weight:700;line-height:1;letter-spacing:-.035em}
   <h2 class="r">Eficaz y eficiente, consistente a medias</h2>
   <div class="cols">
     <div class="r"><div class="verdict pop"><svg viewBox="0 0 56 56"><path d="M10 29 L23 41 L46 15"/></svg></div>
-      <h3>Eficacia</h3><p class="d">Cerró el juicio. <b>¿Reduce el riesgo?</b> Todavía no se sabe.</p></div>
+      <h3>Eficacia</h3><p class="d">Resolvió el conflicto judicial. <b>Falta saber si protege</b>.</p>
+      <div class="cmp">
+        <div class="rowc"><div class="lb"><span>Cerrar el juicio</span><b>Logrado</b></div><div class="bx full"></div></div>
+        <div class="rowc"><div class="lb"><span>Reducir el riesgo</span><b>No se sabe</b></div><div class="bx unk"></div></div>
+      </div></div>
     <div class="r"><div class="verdict pop"><svg viewBox="0 0 56 56"><path d="M10 29 L23 41 L46 15"/></svg></div>
       <h3>Eficiencia</h3><p class="d">Pagó una fracción de lo que estaba en juego.</p>
       <div class="cmp">
         <div class="rowc"><div class="lb"><span>Cargo registrado</span><b>USD 9.890 M</b></div><div class="bx b1"></div></div>
-        <div class="rowc"><div class="lb"><span>Lo que buscaban los estados</span><b>≈ USD 200.000 M</b></div><div class="bx b2"></div></div>
+        <div class="rowc"><div class="lb"><span>Pedían los estados</span><b>≈ USD 200.000 M</b></div><div class="bx b2"></div></div>
       </div></div>
     <div class="r"><div class="verdict half pop"><svg viewBox="0 0 56 56"><path d="M14 28 L42 28"/></svg></div>
-      <h3>Consistencia</h3><p class="d">Mejora real, <b>sin cambiar el diseño de fondo</b>.</p></div>
+      <h3>Consistencia</h3><p class="d">Mejora real, <b>sin cambiar el diseño de fondo</b>.</p>
+      <div class="cmp">
+        <div class="rowc"><div class="lb"><span>Reglas para menores</span><b>Cambiaron</b></div><div class="bx full"></div></div>
+        <div class="rowc"><div class="lb"><span>Feed por algoritmo</span><b>Sigue igual</b></div><div class="bx b2"></div></div>
+      </div></div>
   </div>
   <p class="src">Fuentes: Meta, resultados 3T 2026; The New York Times, 18/08/2026</p>
 </div></section>
